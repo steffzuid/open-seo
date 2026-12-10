@@ -1,6 +1,6 @@
 name: open-seo
 x-app:
-  image: ghcr.io/every-app/open-seo-standalone@sha256:25ce94a683d903e380e531a5de405894fcc01ce517877a0ecb1fa1d348985cf6
+  image: ghcr.io/every-app/open-seo-standalone@sha256:eba428cc96229b00108b6350076e9a4758052d67571d6dd103dff143e12278af
 x-storage:
   CELLD_BUCKET: openseo
   S3_ENDPOINT: http://storage:9000
@@ -36,7 +36,7 @@ services:
         max-size: 10m
         max-file: '3'
   runtime:
-    image: ghcr.io/every-app/open-seo-standalone@sha256:25ce94a683d903e380e531a5de405894fcc01ce517877a0ecb1fa1d348985cf6
+    image: ghcr.io/every-app/open-seo-standalone@sha256:eba428cc96229b00108b6350076e9a4758052d67571d6dd103dff143e12278af
     environment:
       CELLD_BUCKET: openseo
       S3_ENDPOINT: http://storage:9000
@@ -78,7 +78,7 @@ services:
     security_opt:
     - no-new-privileges:true
   init:
-    image: ghcr.io/every-app/open-seo-standalone@sha256:25ce94a683d903e380e531a5de405894fcc01ce517877a0ecb1fa1d348985cf6
+    image: ghcr.io/every-app/open-seo-standalone@sha256:eba428cc96229b00108b6350076e9a4758052d67571d6dd103dff143e12278af
     command:
     - sh
     - /opt/standalone/init.sh
@@ -115,7 +115,7 @@ services:
         max-size: 10m
         max-file: '3'
   crawl-gateway:
-    image: ghcr.io/every-app/open-seo-standalone@sha256:25ce94a683d903e380e531a5de405894fcc01ce517877a0ecb1fa1d348985cf6
+    image: ghcr.io/every-app/open-seo-standalone@sha256:eba428cc96229b00108b6350076e9a4758052d67571d6dd103dff143e12278af
     command:
     - node
     - /opt/standalone/crawl-gateway.mjs
